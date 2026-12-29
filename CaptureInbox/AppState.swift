@@ -110,7 +110,7 @@ final class AppState: ObservableObject {
 
         var result: CaptureClassification?
         if let body { result = await Classifier.classify(text: body) }
-        let category = result.map { CaptureCategory(rawValue: $0.category) ?? .other }
+        let category = result.map { CaptureCategory(modelLabel: $0.category) }
         do {
             try writer.writeEntry(category: category, tags: result?.tags ?? [],
                                   summary: result?.summary, body: body, imageName: imageName)

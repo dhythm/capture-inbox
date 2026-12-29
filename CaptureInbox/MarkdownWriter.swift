@@ -31,9 +31,8 @@ struct MarkdownWriter {
         }
     }
 
-    func writeEntry(category: CaptureCategory?, tags: [String], summary: String?,
-                    body: String?, imageName: String?) throws {
-        let day = formatted("yyyy-MM-dd")
+    func formattedEntry(category: CaptureCategory?, tags: [String], summary: String?,
+                        body: String?, imageName: String?) -> String {
         var entry = "\n## \(formatted("HH:mm:ss"))\n\n- 分類: \(category?.rawValue ?? "未分類")\n"
         if category != nil {
             let labels = tags.flatMap { $0.split(whereSeparator: { $0.isWhitespace }) }
@@ -51,9 +50,22 @@ struct MarkdownWriter {
             entry += "\n" + body
             if !body.hasSuffix("\n") { entry += "\n" }
         }
+        return entry
+    }
+
+    var dailyFile: (day: String, name: String) {
+        let day = formatted("yyyy-MM-dd")
+        return (day, day + ".md")
+    }
+
+    func writeEntry(category: CaptureCategory?, tags: [String], summary: String?,
+                    body: String?, imageName: String?) throws {
+        let (day, name) = dailyFile
+        let entry = formattedEntry(category: category, tags: tags, summary: summary,
+                                   body: body, imageName: imageName)
 
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-        let file = folder.appendingPathComponent(day + ".md")
+        let file = folder.appendingPathComponent(name)
         if !FileManager.default.fileExists(atPath: file.path) {
             try Data("# \(day)\n".utf8).write(to: file, options: .withoutOverwriting)
         }
