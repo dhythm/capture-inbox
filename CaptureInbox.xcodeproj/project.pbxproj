@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		C1C1C1C1C1C1C1C1C1C1001C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C1C1C1C1C1C1C1C1C1C10001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C1C1C1C1C1C1C1C1C1C10007;
+			remoteInfo = CaptureInbox;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		C1C1C1C1C1C1C1C1C1C10004 /* CaptureInbox.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CaptureInbox.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1C1C1C1C1C1C1C1C1C10014 /* CaptureInboxTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CaptureInboxTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 
@@ -17,10 +28,22 @@
 			path = CaptureInbox;
 			sourceTree = "<group>";
 		};
+		C1C1C1C1C1C1C1C1C1C10015 /* CaptureInboxTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CaptureInboxTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		C1C1C1C1C1C1C1C1C1C10009 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1C1C1C1C1C1C1C1C1C10019 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -34,6 +57,7 @@
 			isa = PBXGroup;
 			children = (
 				C1C1C1C1C1C1C1C1C1C10005 /* CaptureInbox */,
+				C1C1C1C1C1C1C1C1C1C10015 /* CaptureInboxTests */,
 				C1C1C1C1C1C1C1C1C1C10003 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -42,6 +66,7 @@
 			isa = PBXGroup;
 			children = (
 				C1C1C1C1C1C1C1C1C1C10004 /* CaptureInbox.app */,
+				C1C1C1C1C1C1C1C1C1C10014 /* CaptureInboxTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -71,6 +96,29 @@
 			productReference = C1C1C1C1C1C1C1C1C1C10004 /* CaptureInbox.app */;
 			productType = "com.apple.product-type.application";
 		};
+		C1C1C1C1C1C1C1C1C1C10017 /* CaptureInboxTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1C1C1C1C1C1C1C1C1C1001E /* Build configuration list for PBXNativeTarget "CaptureInboxTests" */;
+			buildPhases = (
+				C1C1C1C1C1C1C1C1C1C10018 /* Sources */,
+				C1C1C1C1C1C1C1C1C1C10019 /* Frameworks */,
+				C1C1C1C1C1C1C1C1C1C1001A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C1C1C1C1C1C1C1C1C1C1001B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C1C1C1C1C1C1C1C1C1C10015 /* CaptureInboxTests */,
+			);
+			name = CaptureInboxTests;
+			packageProductDependencies = (
+			);
+			productName = CaptureInboxTests;
+			productReference = C1C1C1C1C1C1C1C1C1C10014 /* CaptureInboxTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -81,6 +129,10 @@
 				LastSwiftUpdateCheck = 2600;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
+					C1C1C1C1C1C1C1C1C1C10017 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = C1C1C1C1C1C1C1C1C1C10007;
+					};
 					C1C1C1C1C1C1C1C1C1C10007 = {
 						CreatedOnToolsVersion = 26.0;
 					};
@@ -102,12 +154,20 @@
 			projectRoot = "";
 			targets = (
 				C1C1C1C1C1C1C1C1C1C10007 /* CaptureInbox */,
+				C1C1C1C1C1C1C1C1C1C10017 /* CaptureInboxTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		C1C1C1C1C1C1C1C1C1C1000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1C1C1C1C1C1C1C1C1C1001A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -124,7 +184,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C1C1C1C1C1C1C1C1C1C10018 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C1C1C1C1C1C1C1C1C1C1001B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C1C1C1C1C1C1C1C1C1C10007 /* CaptureInbox */;
+			targetProxy = C1C1C1C1C1C1C1C1C1C1001C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		C1C1C1C1C1C1C1C1C1C1000C /* Debug */ = {
@@ -292,6 +367,30 @@
 			};
 			name = Release;
 		};
+		C1C1C1C1C1C1C1C1C1C1001F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dhythm.CaptureInboxTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CaptureInbox.app/Contents/MacOS/CaptureInbox";
+			};
+			name = Debug;
+		};
+		C1C1C1C1C1C1C1C1C1C10020 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dhythm.CaptureInboxTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CaptureInbox.app/Contents/MacOS/CaptureInbox";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -309,6 +408,15 @@
 			buildConfigurations = (
 				C1C1C1C1C1C1C1C1C1C1000F /* Debug */,
 				C1C1C1C1C1C1C1C1C1C10010 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1C1C1C1C1C1C1C1C1C1001E /* Build configuration list for PBXNativeTarget "CaptureInboxTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1C1C1C1C1C1C1C1C1C1001F /* Debug */,
+				C1C1C1C1C1C1C1C1C1C10020 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -6,6 +6,10 @@ enum CaptureCategory: String, CaseIterable {
     case memo = "メモ"
     case contact = "連絡"
     case other = "その他"
+
+    init(modelLabel: String) {
+        self = CaptureCategory(rawValue: modelLabel) ?? .other
+    }
 }
 
 @Generable(description: "クリップボードから取り込んだテキストの分類結果")
