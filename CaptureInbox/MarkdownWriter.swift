@@ -35,7 +35,8 @@ struct MarkdownWriter {
                         body: String?, imageName: String?) -> String {
         var entry = "\n## \(formatted("HH:mm:ss"))\n\n- 分類: \(category?.rawValue ?? "未分類")\n"
         if category != nil {
-            let labels = tags.flatMap { $0.split(whereSeparator: { $0.isWhitespace }) }
+            let labels = tags.joined(separator: " ")
+                .split(whereSeparator: { $0.isWhitespace })
                 .map { $0.drop(while: { $0 == "#" }) }.filter { !$0.isEmpty }
             if !labels.isEmpty {
                 entry += "- タグ: " + labels.prefix(3).map { "#\($0)" }.joined(separator: " ") + "\n"
